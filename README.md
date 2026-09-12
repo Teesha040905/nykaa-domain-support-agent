@@ -69,7 +69,7 @@ mcp_integration/            -- MCP server + client (renamed from `mcp/`,
 resilience/                 -- SQLite checkpoint demo, retry, timeouts
 evaluation/                 -- golden set, RAG triad, calibration results,
                                 chunking evaluation results, transcripts/
-tests/                      -- pytest suite (92 tests)
+tests/                      -- pytest suite (97 tests)
 ```
 
 ## 4. Installation
@@ -131,7 +131,7 @@ Delayed shipment count: 13   Delayed shipment percentage: 21.67%
 
 ## 8. Knowledge base
 
-12 original-wording documents in `knowledge_base/*.txt`, each with a
+13 original-wording documents in `knowledge_base/*.txt`, each with a
 `DOCUMENT_ID:`/`TITLE:` header and 3–5 sentences, covering all 12 required
 topics: return window by category, COD refund timelines, delivery SLAs,
 reverse-pickup eligibility, warranty by category, cancellation policy,
