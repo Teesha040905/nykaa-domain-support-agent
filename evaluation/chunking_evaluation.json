@@ -1,0 +1,517 @@
+{
+  "fixed_overlap": {
+    "strategy": "fixed_overlap",
+    "per_query": [
+      {
+        "retrieved": [
+          "return_policy",
+          "reverse_pickup",
+          "size_exchange"
+        ],
+        "relevant": [
+          "return_policy",
+          "size_exchange"
+        ],
+        "intersection": [
+          "return_policy",
+          "size_exchange"
+        ],
+        "precision_at_3": 0.6667,
+        "recall_at_3": 1.0,
+        "query": "What is the return window for apparel and footwear?"
+      },
+      {
+        "retrieved": [
+          "cancellation",
+          "cod_refund",
+          "payment_retry"
+        ],
+        "relevant": [
+          "cod_refund"
+        ],
+        "intersection": [
+          "cod_refund"
+        ],
+        "precision_at_3": 0.3333,
+        "recall_at_3": 1.0,
+        "query": "How long does a COD refund take to reach my bank account?"
+      },
+      {
+        "retrieved": [
+          "damaged_item",
+          "delivery_sla",
+          "size_exchange"
+        ],
+        "relevant": [
+          "delivery_sla"
+        ],
+        "intersection": [
+          "delivery_sla"
+        ],
+        "precision_at_3": 0.3333,
+        "recall_at_3": 1.0,
+        "query": "What is the estimated delivery time for a metro city order?"
+      },
+      {
+        "retrieved": [
+          "damaged_item",
+          "international_shipping",
+          "reverse_pickup"
+        ],
+        "relevant": [
+          "reverse_pickup"
+        ],
+        "intersection": [
+          "reverse_pickup"
+        ],
+        "precision_at_3": 0.3333,
+        "recall_at_3": 1.0,
+        "query": "Is reverse pickup available for returns at my address?"
+      },
+      {
+        "retrieved": [
+          "damaged_item",
+          "return_policy",
+          "warranty"
+        ],
+        "relevant": [
+          "warranty"
+        ],
+        "intersection": [
+          "warranty"
+        ],
+        "precision_at_3": 0.3333,
+        "recall_at_3": 1.0,
+        "query": "What is the warranty period for electronics accessories?"
+      },
+      {
+        "retrieved": [
+          "cancellation",
+          "international_shipping",
+          "payment_retry"
+        ],
+        "relevant": [
+          "cancellation"
+        ],
+        "intersection": [
+          "cancellation"
+        ],
+        "precision_at_3": 0.3333,
+        "recall_at_3": 1.0,
+        "query": "Can I cancel my order after it has been shipped?"
+      },
+      {
+        "retrieved": [
+          "escalation_matrix",
+          "loyalty_points",
+          "payment_retry"
+        ],
+        "relevant": [
+          "loyalty_points"
+        ],
+        "intersection": [
+          "loyalty_points"
+        ],
+        "precision_at_3": 0.3333,
+        "recall_at_3": 1.0,
+        "query": "When do my loyalty points expire?"
+      },
+      {
+        "retrieved": [
+          "cod_refund",
+          "escalation_matrix",
+          "payment_retry"
+        ],
+        "relevant": [
+          "payment_retry"
+        ],
+        "intersection": [
+          "payment_retry"
+        ],
+        "precision_at_3": 0.3333,
+        "recall_at_3": 1.0,
+        "query": "What happens if my online payment fails at checkout?"
+      },
+      {
+        "retrieved": [
+          "return_policy",
+          "reverse_pickup",
+          "size_exchange"
+        ],
+        "relevant": [
+          "return_policy",
+          "size_exchange"
+        ],
+        "intersection": [
+          "return_policy",
+          "size_exchange"
+        ],
+        "precision_at_3": 0.6667,
+        "recall_at_3": 1.0,
+        "query": "How do I exchange an apparel item for a different size?"
+      },
+      {
+        "retrieved": [
+          "damaged_item",
+          "reverse_pickup",
+          "warranty"
+        ],
+        "relevant": [
+          "damaged_item"
+        ],
+        "intersection": [
+          "damaged_item"
+        ],
+        "precision_at_3": 0.3333,
+        "recall_at_3": 1.0,
+        "query": "What should I do if I receive a damaged item?"
+      },
+      {
+        "retrieved": [
+          "international_shipping",
+          "return_policy",
+          "warranty"
+        ],
+        "relevant": [
+          "international_shipping"
+        ],
+        "intersection": [
+          "international_shipping"
+        ],
+        "precision_at_3": 0.3333,
+        "recall_at_3": 1.0,
+        "query": "Which countries can Nykaa ship products to internationally?"
+      },
+      {
+        "retrieved": [
+          "damaged_item",
+          "delivery_sla",
+          "escalation_matrix"
+        ],
+        "relevant": [
+          "escalation_matrix"
+        ],
+        "intersection": [
+          "escalation_matrix"
+        ],
+        "precision_at_3": 0.3333,
+        "recall_at_3": 1.0,
+        "query": "How do I escalate an unresolved support case to a specialist?"
+      },
+      {
+        "retrieved": [
+          "cancellation",
+          "cod_refund",
+          "payment_retry"
+        ],
+        "relevant": [
+          "cod_refund",
+          "payment_retry"
+        ],
+        "intersection": [
+          "cod_refund",
+          "payment_retry"
+        ],
+        "precision_at_3": 0.6667,
+        "recall_at_3": 1.0,
+        "query": "My payment failed but I was charged and now I want a refund, what happens?"
+      },
+      {
+        "retrieved": [
+          "cancellation",
+          "loyalty_points",
+          "payment_retry"
+        ],
+        "relevant": [
+          "cancellation",
+          "loyalty_points"
+        ],
+        "intersection": [
+          "cancellation",
+          "loyalty_points"
+        ],
+        "precision_at_3": 0.6667,
+        "recall_at_3": 1.0,
+        "query": "Can I cancel my order and will I get my loyalty points back?"
+      },
+      {
+        "retrieved": [
+          "cod_refund",
+          "international_shipping",
+          "reverse_pickup"
+        ],
+        "relevant": [
+          "cod_refund",
+          "reverse_pickup"
+        ],
+        "intersection": [
+          "cod_refund",
+          "reverse_pickup"
+        ],
+        "precision_at_3": 0.6667,
+        "recall_at_3": 1.0,
+        "query": "If a courier can't reach my address for return pickup, can I still get a refund?"
+      }
+    ],
+    "average_precision_at_3": 0.4444,
+    "average_recall_at_3": 1.0
+  },
+  "sentence": {
+    "strategy": "sentence",
+    "per_query": [
+      {
+        "retrieved": [
+          "return_policy",
+          "size_exchange",
+          "warranty"
+        ],
+        "relevant": [
+          "return_policy",
+          "size_exchange"
+        ],
+        "intersection": [
+          "return_policy",
+          "size_exchange"
+        ],
+        "precision_at_3": 0.6667,
+        "recall_at_3": 1.0,
+        "query": "What is the return window for apparel and footwear?"
+      },
+      {
+        "retrieved": [
+          "cancellation",
+          "cod_refund",
+          "payment_retry"
+        ],
+        "relevant": [
+          "cod_refund"
+        ],
+        "intersection": [
+          "cod_refund"
+        ],
+        "precision_at_3": 0.3333,
+        "recall_at_3": 1.0,
+        "query": "How long does a COD refund take to reach my bank account?"
+      },
+      {
+        "retrieved": [
+          "damaged_item",
+          "delivery_sla",
+          "size_exchange"
+        ],
+        "relevant": [
+          "delivery_sla"
+        ],
+        "intersection": [
+          "delivery_sla"
+        ],
+        "precision_at_3": 0.3333,
+        "recall_at_3": 1.0,
+        "query": "What is the estimated delivery time for a metro city order?"
+      },
+      {
+        "retrieved": [
+          "damaged_item",
+          "international_shipping",
+          "reverse_pickup"
+        ],
+        "relevant": [
+          "reverse_pickup"
+        ],
+        "intersection": [
+          "reverse_pickup"
+        ],
+        "precision_at_3": 0.3333,
+        "recall_at_3": 1.0,
+        "query": "Is reverse pickup available for returns at my address?"
+      },
+      {
+        "retrieved": [
+          "loyalty_points",
+          "return_policy",
+          "warranty"
+        ],
+        "relevant": [
+          "warranty"
+        ],
+        "intersection": [
+          "warranty"
+        ],
+        "precision_at_3": 0.3333,
+        "recall_at_3": 1.0,
+        "query": "What is the warranty period for electronics accessories?"
+      },
+      {
+        "retrieved": [
+          "cancellation",
+          "delivery_sla",
+          "payment_retry"
+        ],
+        "relevant": [
+          "cancellation"
+        ],
+        "intersection": [
+          "cancellation"
+        ],
+        "precision_at_3": 0.3333,
+        "recall_at_3": 1.0,
+        "query": "Can I cancel my order after it has been shipped?"
+      },
+      {
+        "retrieved": [
+          "cod_refund",
+          "loyalty_points",
+          "return_policy"
+        ],
+        "relevant": [
+          "loyalty_points"
+        ],
+        "intersection": [
+          "loyalty_points"
+        ],
+        "precision_at_3": 0.3333,
+        "recall_at_3": 1.0,
+        "query": "When do my loyalty points expire?"
+      },
+      {
+        "retrieved": [
+          "cod_refund",
+          "escalation_matrix",
+          "payment_retry"
+        ],
+        "relevant": [
+          "payment_retry"
+        ],
+        "intersection": [
+          "payment_retry"
+        ],
+        "precision_at_3": 0.3333,
+        "recall_at_3": 1.0,
+        "query": "What happens if my online payment fails at checkout?"
+      },
+      {
+        "retrieved": [
+          "return_policy",
+          "reverse_pickup",
+          "size_exchange"
+        ],
+        "relevant": [
+          "return_policy",
+          "size_exchange"
+        ],
+        "intersection": [
+          "return_policy",
+          "size_exchange"
+        ],
+        "precision_at_3": 0.6667,
+        "recall_at_3": 1.0,
+        "query": "How do I exchange an apparel item for a different size?"
+      },
+      {
+        "retrieved": [
+          "damaged_item",
+          "return_policy",
+          "warranty"
+        ],
+        "relevant": [
+          "damaged_item"
+        ],
+        "intersection": [
+          "damaged_item"
+        ],
+        "precision_at_3": 0.3333,
+        "recall_at_3": 1.0,
+        "query": "What should I do if I receive a damaged item?"
+      },
+      {
+        "retrieved": [
+          "international_shipping",
+          "return_policy",
+          "reverse_pickup"
+        ],
+        "relevant": [
+          "international_shipping"
+        ],
+        "intersection": [
+          "international_shipping"
+        ],
+        "precision_at_3": 0.3333,
+        "recall_at_3": 1.0,
+        "query": "Which countries can Nykaa ship products to internationally?"
+      },
+      {
+        "retrieved": [
+          "damaged_item",
+          "delivery_sla",
+          "escalation_matrix"
+        ],
+        "relevant": [
+          "escalation_matrix"
+        ],
+        "intersection": [
+          "escalation_matrix"
+        ],
+        "precision_at_3": 0.3333,
+        "recall_at_3": 1.0,
+        "query": "How do I escalate an unresolved support case to a specialist?"
+      },
+      {
+        "retrieved": [
+          "cod_refund",
+          "damaged_item",
+          "payment_retry"
+        ],
+        "relevant": [
+          "cod_refund",
+          "payment_retry"
+        ],
+        "intersection": [
+          "cod_refund",
+          "payment_retry"
+        ],
+        "precision_at_3": 0.6667,
+        "recall_at_3": 1.0,
+        "query": "My payment failed but I was charged and now I want a refund, what happens?"
+      },
+      {
+        "retrieved": [
+          "cancellation",
+          "loyalty_points",
+          "payment_retry"
+        ],
+        "relevant": [
+          "cancellation",
+          "loyalty_points"
+        ],
+        "intersection": [
+          "cancellation",
+          "loyalty_points"
+        ],
+        "precision_at_3": 0.6667,
+        "recall_at_3": 1.0,
+        "query": "Can I cancel my order and will I get my loyalty points back?"
+      },
+      {
+        "retrieved": [
+          "cod_refund",
+          "international_shipping",
+          "reverse_pickup"
+        ],
+        "relevant": [
+          "cod_refund",
+          "reverse_pickup"
+        ],
+        "intersection": [
+          "cod_refund",
+          "reverse_pickup"
+        ],
+        "precision_at_3": 0.6667,
+        "recall_at_3": 1.0,
+        "query": "If a courier can't reach my address for return pickup, can I still get a refund?"
+      }
+    ],
+    "average_precision_at_3": 0.4444,
+    "average_recall_at_3": 1.0
+  },
+  "recommended_strategy": "sentence"
+}

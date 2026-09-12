@@ -1,0 +1,4 @@
+DOCUMENT_ID: return_policy
+TITLE: Return Window By Product Category
+
+Nykaa allows returns within 15 days of delivery for Apparel and Footwear, provided tags and packaging are intact. Beauty products can be returned within 7 days only if the item is unopened and factory-sealed, since opened cosmetics cannot be resold. Electronics accessories carry a 10-day return window and must include all original accessories and the invoice. Home category items may be returned within 15 days if they are unused and in their original packaging. Items marked "Non-Returnable" at checkout, such as earrings and intimate apparel, cannot be returned for hygiene reasons.

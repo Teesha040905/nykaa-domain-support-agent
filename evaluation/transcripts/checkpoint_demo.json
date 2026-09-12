@@ -1,0 +1,65 @@
+{
+  "steps": [
+    {
+      "step": "before_interruption",
+      "node_log_so_far": [
+        "input_guard",
+        "intent_router"
+      ],
+      "execution_counts": {
+        "input_guard": 1,
+        "intent_router": 1
+      }
+    },
+    {
+      "step": "checkpoint_state_inspected",
+      "checkpoint_exists": true,
+      "next_nodes_pending": []
+    },
+    {
+      "step": "after_resume",
+      "node_log_final": [
+        "input_guard",
+        "intent_router",
+        "rag_node",
+        "output_guard",
+        "structured_response"
+      ],
+      "execution_counts": {
+        "input_guard": 1,
+        "intent_router": 1,
+        "rag_node": 1,
+        "output_guard": 1,
+        "structured_response": 1
+      },
+      "structured_response": {
+        "answer": "Based on Nykaa policy: A maximum of two reverse-pickup attempts will be made before the return request is cancelled. Customers must provide valid bank or UPI details within 10 days of the return being approved, or the refund will be held pending verification.",
+        "intent": "policy",
+        "source_documents": [
+          "reverse_pickup",
+          "cod_refund",
+          "warranty"
+        ],
+        "order": null,
+        "grounded": true,
+        "escalation_required": false,
+        "trace_id": "checkpoint-demo-thread"
+      }
+    }
+  ],
+  "counts_before_resume": {
+    "input_guard": 1,
+    "intent_router": 1
+  },
+  "counts_after_resume": {
+    "input_guard": 1,
+    "intent_router": 1,
+    "rag_node": 1,
+    "output_guard": 1,
+    "structured_response": 1
+  },
+  "nodes_not_re_executed": [
+    "input_guard",
+    "intent_router"
+  ]
+}

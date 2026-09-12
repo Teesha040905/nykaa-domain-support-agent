@@ -1,0 +1,26 @@
+{
+  "thread_id": "demo-fresh",
+  "turns": [
+    {
+      "query": "What is the delivery SLA?",
+      "answer": "Based on Nykaa policy: Nykaa allows returns within 15 days of delivery for Apparel and Footwear, provided tags and packaging are intact. Reverse pickup, where a courier collects the returned item from the customer's address, is available for pin codes serviced by Nykaa's logistics partners, which covers roughly 85% of deliverable pin codes."
+    }
+  ],
+  "persisted_history": [
+    {
+      "role": "user",
+      "content": "What is the delivery SLA?",
+      "timestamp": "2026-09-12T14:06:37.170779+00:00"
+    },
+    {
+      "role": "assistant",
+      "content": "Based on Nykaa policy: Nykaa allows returns within 15 days of delivery for Apparel and Footwear, provided tags and packaging are intact. Reverse pickup, where a courier collects the returned item from the customer's address, is available for pin codes serviced by Nykaa's logistics partners, which covers roughly 85% of deliverable pin codes.",
+      "timestamp": "2026-09-12T14:06:37.183782+00:00"
+    }
+  ],
+  "proof_of_isolation": {
+    "continuing_thread_history_length": 4,
+    "fresh_thread_history_length": 2,
+    "note": "fresh_thread history contains only its own turn, not any turn from continuing_thread"
+  }
+}

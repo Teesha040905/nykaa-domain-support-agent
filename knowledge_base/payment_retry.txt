@@ -1,0 +1,4 @@
+DOCUMENT_ID: payment_retry
+TITLE: Payment-Failure And Retry Policy
+
+If an online payment fails during checkout but the amount is debited from the customer's account, the amount is automatically reversed by the payment gateway within 5-7 business days. Customers are allowed up to 3 payment retry attempts per checkout session before the session is temporarily locked for 30 minutes as a fraud-prevention measure. If a payment shows as "Failed" but the order still appears as "Placed," customer support must verify gateway status before advising the customer to retry, to avoid duplicate charges. Orders stuck in a failed-payment state for more than 24 hours are automatically cancelled.

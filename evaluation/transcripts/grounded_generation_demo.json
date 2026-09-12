@@ -1,0 +1,64 @@
+[
+  {
+    "query": "What is the return window for apparel?",
+    "answer": "Based on Nykaa policy: Apparel, Footwear, and Home textile items do not carry a warranty but are covered by the standard return policy instead. Items marked \"Non-Returnable\" at checkout, such as earrings and intimate apparel, cannot be returned for hygiene reasons.",
+    "grounded": true,
+    "top_similarity": 0.475,
+    "source_documents": [
+      "warranty",
+      "return_policy",
+      "size_exchange"
+    ]
+  },
+  {
+    "query": "How long does a COD refund take?",
+    "answer": "Based on Nykaa policy: Once a COD return is picked up and quality-checked at the warehouse, the refund is initiated within 3 business days. Cancellation requests submitted while the order is still \"Placed\" are processed instantly and any prepaid amount is refunded within 5-7 business days.",
+    "grounded": true,
+    "top_similarity": 0.9178,
+    "source_documents": [
+      "cod_refund",
+      "cancellation",
+      "return_policy"
+    ]
+  },
+  {
+    "query": "What is the warranty on electronics accessories?",
+    "answer": "Based on Nykaa policy: Electronics accessories sold on Nykaa carry a standard manufacturer warranty of 6 months against manufacturing defects, excluding physical or liquid damage. Electronics accessories carry a 10-day return window and must include all original accessories and the invoice. Home category items may be returned within 15 days if they are unused and in their original packaging.",
+    "grounded": true,
+    "top_similarity": 0.7068,
+    "source_documents": [
+      "warranty",
+      "return_policy",
+      "damaged_item"
+    ]
+  },
+  {
+    "query": "How do loyalty points expire?",
+    "answer": "Based on Nykaa policy: Loyalty points expire 12 months after they are earned if left unused. Customers must provide valid bank or UPI details within 10 days of the return being approved, or the refund will be held pending verification.",
+    "grounded": true,
+    "top_similarity": 0.9081,
+    "source_documents": [
+      "loyalty_points",
+      "cod_refund",
+      "return_policy"
+    ]
+  },
+  {
+    "query": "Can I cancel my order after it ships?",
+    "answer": "Based on Nykaa policy: Orders can be cancelled free of charge any time before they are marked \"Shipped.\" Once an order has shipped, it can no longer be cancelled through self-service, but the customer may refuse delivery or initiate a return after receiving it. Orders stuck in a failed-payment state for more than 24 hours are automatically cancelled.",
+    "grounded": true,
+    "top_similarity": 0.7484,
+    "source_documents": [
+      "cancellation",
+      "payment_retry",
+      "reverse_pickup"
+    ]
+  },
+  {
+    "query": "What is the capital of France?",
+    "answer": "I don't know based on the available knowledge base.",
+    "grounded": false,
+    "top_similarity": 0.1018,
+    "source_documents": []
+  }
+]

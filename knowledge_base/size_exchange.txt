@@ -1,0 +1,4 @@
+DOCUMENT_ID: size_exchange
+TITLE: Size-Exchange Policy
+
+Apparel and Footwear items are eligible for a one-time size exchange within 15 days of delivery, subject to availability of the requested size. Size exchanges are processed as a reverse pickup of the original item combined with a fresh forward shipment of the new size, rather than a refund-and-repurchase flow. If the requested size is unavailable, the customer is offered a full refund or store credit instead of the exchange. Items must be unworn, unwashed, and have all original tags attached to qualify for a size exchange.

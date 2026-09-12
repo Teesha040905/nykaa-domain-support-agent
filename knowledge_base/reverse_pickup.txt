@@ -1,0 +1,4 @@
+DOCUMENT_ID: reverse_pickup
+TITLE: Reverse-Pickup Eligibility
+
+Reverse pickup, where a courier collects the returned item from the customer's address, is available for pin codes serviced by Nykaa's logistics partners, which covers roughly 85% of deliverable pin codes. If reverse pickup is unavailable at a given address, the customer must self-ship the item to the designated warehouse and upload the courier receipt to claim a refund. Reverse pickup requests must be scheduled within the applicable return window for the product category, and the item must be handed over in its original packaging with all tags attached. A maximum of two reverse-pickup attempts will be made before the return request is cancelled.

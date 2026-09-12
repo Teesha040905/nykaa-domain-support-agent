@@ -1,0 +1,16 @@
+Order ORD0001: {
+  "record_id": "ORD0001",
+  "status": "Returned",
+  "order_value_inr": 3730,
+  "escalation_score": 0.1467,
+  "escalation_required": false,
+  "escalation_threshold": 0.6694
+}
+Order ORD0002: {
+  "record_id": "ORD0002",
+  "status": "Refunded",
+  "order_value_inr": 3668,
+  "escalation_score": 0.1733,
+  "escalation_required": false,
+  "escalation_threshold": 0.6694
+}

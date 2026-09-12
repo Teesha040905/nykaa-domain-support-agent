@@ -1,0 +1,4 @@
+DOCUMENT_ID: cod_refund
+TITLE: Cash-On-Delivery Refund Timelines
+
+For orders paid via Cash on Delivery (COD), refunds are issued to the customer's registered bank account or UPI ID rather than the original payment method, since no card or wallet was used. Once a COD return is picked up and quality-checked at the warehouse, the refund is initiated within 3 business days. Bank account refunds typically reflect within 5-7 business days after initiation, while UPI refunds usually reflect within 2-3 business days. Customers must provide valid bank or UPI details within 10 days of the return being approved, or the refund will be held pending verification.

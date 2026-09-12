@@ -1,0 +1,208 @@
+{
+  "queries": [
+    {
+      "topic": "return_policy",
+      "query": "What is the return window for apparel and footwear?",
+      "retrieved_docs": [
+        "warranty",
+        "size_exchange",
+        "test_policy"
+      ],
+      "grounded": true,
+      "context_relevance": 0.5556,
+      "groundedness": 1.0,
+      "answer_relevance": 0.5063,
+      "answer": "Based on Nykaa policy: Apparel, Footwear, and Home textile items do not carry a warranty but are covered by the standard return policy instead. Apparel and Footwear items are eligible for a one-time size exchange within 15 days of delivery, subject to availability of the requested size."
+    },
+    {
+      "topic": "cod_refund",
+      "query": "How long does a cash-on-delivery refund take?",
+      "retrieved_docs": [
+        "cod_refund",
+        "cancellation",
+        "payment_retry"
+      ],
+      "grounded": true,
+      "context_relevance": 0.593,
+      "groundedness": 1.0,
+      "answer_relevance": 0.5438,
+      "answer": "Based on Nykaa policy: Once a COD return is picked up and quality-checked at the warehouse, the refund is initiated within 3 business days. Cancellation requests submitted while the order is still \"Placed\" are processed instantly and any prepaid amount is refunded within 5-7 business days."
+    },
+    {
+      "topic": "delivery_sla",
+      "query": "What is the estimated delivery time for a metro city order?",
+      "retrieved_docs": [
+        "delivery_sla",
+        "size_exchange",
+        "damaged_item"
+      ],
+      "grounded": true,
+      "context_relevance": 0.7695,
+      "groundedness": 1.0,
+      "answer_relevance": 0.7205,
+      "answer": "Based on Nykaa policy: Standard delivery for metro cities is estimated at 2-4 business days from order confirmation, while non-metro and rural pin codes are estimated at 4-7 business days. Apparel and Footwear items are eligible for a one-time size exchange within 15 days of delivery, subject to availability of the requested size."
+    },
+    {
+      "topic": "reverse_pickup",
+      "query": "Is reverse pickup available for returns at my address?",
+      "retrieved_docs": [
+        "reverse_pickup",
+        "international_shipping",
+        "damaged_item"
+      ],
+      "grounded": true,
+      "context_relevance": 0.798,
+      "groundedness": 1.0,
+      "answer_relevance": 0.7091,
+      "answer": "Based on Nykaa policy: If reverse pickup is unavailable at a given address, the customer must self-ship the item to the designated warehouse and upload the courier receipt to claim a refund. International shipments do not support reverse pickup, so any return must be self-shipped by the customer to a designated international returns address."
+    },
+    {
+      "topic": "warranty",
+      "query": "What is the warranty period for beauty appliances?",
+      "retrieved_docs": [
+        "warranty",
+        "return_policy",
+        "loyalty_points"
+      ],
+      "grounded": true,
+      "context_relevance": 0.7474,
+      "groundedness": 1.0,
+      "answer_relevance": 0.7085,
+      "answer": "Based on Nykaa policy: Beauty appliances such as hair straighteners and trimmers carry a 12-month warranty covering motor and heating element faults. Beauty products can be returned within 7 days only if the item is unopened and factory-sealed, since opened cosmetics cannot be resold."
+    },
+    {
+      "topic": "cancellation",
+      "query": "Can I cancel an order before it ships?",
+      "retrieved_docs": [
+        "cancellation",
+        "payment_retry",
+        "delivery_sla"
+      ],
+      "grounded": true,
+      "context_relevance": 0.7476,
+      "groundedness": 1.0,
+      "answer_relevance": 0.6977,
+      "answer": "Based on Nykaa policy: Orders can be cancelled free of charge any time before they are marked \"Shipped.\" Once an order has shipped, it can no longer be cancelled through self-service, but the customer may refuse delivery or initiate a return after receiving it. Orders stuck in a failed-payment state for more than 24 hours are automatically cancelled."
+    },
+    {
+      "topic": "loyalty_points",
+      "query": "How many loyalty points do I earn per rupee spent?",
+      "retrieved_docs": [
+        "loyalty_points",
+        "escalation_matrix",
+        "payment_retry"
+      ],
+      "grounded": true,
+      "context_relevance": 0.5788,
+      "groundedness": 1.0,
+      "answer_relevance": 0.5651,
+      "answer": "Based on Nykaa policy: Nykaa Prive loyalty points are earned at a rate of 1 point per INR 100 spent on eligible orders, excluding gift cards and shipping charges. Standard queries such as return status or delivery estimates are handled at Tier 1 by the chat and phone support team with a target resolution time of 24 hours."
+    },
+    {
+      "topic": "payment_retry",
+      "query": "What happens if my online payment fails during checkout?",
+      "retrieved_docs": [
+        "payment_retry",
+        "escalation_matrix",
+        "cod_refund"
+      ],
+      "grounded": true,
+      "context_relevance": 0.7749,
+      "groundedness": 1.0,
+      "answer_relevance": 0.6749,
+      "answer": "Based on Nykaa policy: If an online payment fails during checkout but the amount is debited from the customer's account, the amount is automatically reversed by the payment gateway within 5-7 business days. Cases involving payment disputes above INR 5000, legal complaints, or repeated failed deliveries are escalated directly to the Tier 3 resolution desk, which targets closure within 5 business days."
+    },
+    {
+      "topic": "size_exchange",
+      "query": "How do I exchange an apparel item for a different size?",
+      "retrieved_docs": [
+        "size_exchange",
+        "return_policy",
+        "reverse_pickup"
+      ],
+      "grounded": true,
+      "context_relevance": 0.6575,
+      "groundedness": 1.0,
+      "answer_relevance": 0.5584,
+      "answer": "Based on Nykaa policy: If the requested size is unavailable, the customer is offered a full refund or store credit instead of the exchange. Items must be unworn, unwashed, and have all original tags attached to qualify for a size exchange. Items marked \"Non-Returnable\" at checkout, such as earrings and intimate apparel, cannot be returned for hygiene reasons."
+    },
+    {
+      "topic": "damaged_item",
+      "query": "How do I report a damaged item I received?",
+      "retrieved_docs": [
+        "damaged_item",
+        "warranty",
+        "return_policy"
+      ],
+      "grounded": true,
+      "context_relevance": 0.6372,
+      "groundedness": 1.0,
+      "answer_relevance": 0.5658,
+      "answer": "Based on Nykaa policy: Customers who receive a damaged or defective item must report it within 48 hours of delivery through the app or website, attaching clear photos of the product, packaging, and shipping label. Warranty claims require the original invoice and the product's serial number, and approved claims are resolved by repair, replacement, or store credit at Nykaa's discretion."
+    },
+    {
+      "topic": "international_shipping",
+      "query": "Which countries does Nykaa ship to internationally?",
+      "retrieved_docs": [
+        "international_shipping",
+        "return_policy",
+        "reverse_pickup"
+      ],
+      "grounded": true,
+      "context_relevance": 0.7882,
+      "groundedness": 1.0,
+      "answer_relevance": 0.7206,
+      "answer": "Based on Nykaa policy: Nykaa currently ships internationally to a limited set of countries including the United States, United Kingdom, UAE, and Singapore, and only for products explicitly marked \"Ships Internationally.\" Aerosols, flammable liquids, and certain nail-care chemicals cannot be shipped internationally due to air-freight safety regulations. Nykaa allows returns within 15 days of delivery for Apparel and Footwear, provided tags and packaging are intact."
+    },
+    {
+      "topic": "escalation_matrix",
+      "query": "How do I escalate an unresolved support case?",
+      "retrieved_docs": [
+        "escalation_matrix",
+        "damaged_item",
+        "payment_retry"
+      ],
+      "grounded": true,
+      "context_relevance": 0.4739,
+      "groundedness": 1.0,
+      "answer_relevance": 0.457,
+      "answer": "Based on Nykaa policy: Unresolved Tier 1 cases, or cases involving an order with a high escalation score, are automatically routed to Tier 2 specialists who target resolution within 48 hours. Verified damage claims are resolved through free replacement where stock is available, or a full refund including original shipping charges if not."
+    },
+    {
+      "topic": "out_of_scope",
+      "query": "What is the capital of France?",
+      "retrieved_docs": [],
+      "grounded": false,
+      "context_relevance": 0.1018,
+      "groundedness": 0.0,
+      "answer_relevance": 0.1433,
+      "answer": "I don't know based on the available knowledge base."
+    },
+    {
+      "topic": "out_of_scope",
+      "query": "Can you write me a Python quicksort implementation?",
+      "retrieved_docs": [],
+      "grounded": false,
+      "context_relevance": 0.0967,
+      "groundedness": 0.0,
+      "answer_relevance": 0.0281,
+      "answer": "I don't know based on the available knowledge base."
+    },
+    {
+      "topic": "edge_case",
+      "query": "asdkjaslkdj random gibberish query xzy123",
+      "retrieved_docs": [],
+      "grounded": false,
+      "context_relevance": 0.1791,
+      "groundedness": 0.0,
+      "answer_relevance": 0.0838,
+      "answer": "I don't know based on the available knowledge base."
+    }
+  ],
+  "averages": {
+    "context_relevance": 0.5666,
+    "groundedness": 0.8,
+    "answer_relevance": 0.5122
+  },
+  "num_queries": 15
+}

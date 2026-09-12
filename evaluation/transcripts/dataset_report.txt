@@ -1,0 +1,15 @@
+Total orders: 60
+Counts by category:
+  Apparel: 16
+  Beauty: 11
+  Electronics: 13
+  Footwear: 9
+  Home: 11
+Counts by status:
+  Delivered: 22
+  Placed: 9
+  Refunded: 8
+  Returned: 10
+  Shipped: 11
+Delayed shipment count: 13
+Delayed shipment percentage: 21.67%

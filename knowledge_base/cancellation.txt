@@ -1,0 +1,4 @@
+DOCUMENT_ID: cancellation
+TITLE: Order-Cancellation Policy
+
+Orders can be cancelled free of charge any time before they are marked "Shipped." Once an order has shipped, it can no longer be cancelled through self-service, but the customer may refuse delivery or initiate a return after receiving it. Cancellation requests submitted while the order is still "Placed" are processed instantly and any prepaid amount is refunded within 5-7 business days. Partial cancellation of a single item within a multi-item order is supported as long as the remaining items have not yet been packed for shipment.

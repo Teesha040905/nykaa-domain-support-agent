@@ -1,0 +1,36 @@
+{
+  "thread_id": "demo-continuing",
+  "turns": [
+    {
+      "query": "What is the return policy?",
+      "answer": "Based on Nykaa policy: A maximum of two reverse-pickup attempts will be made before the return request is cancelled. Customers must provide valid bank or UPI details within 10 days of the return being approved, or the refund will be held pending verification."
+    },
+    {
+      "query": "What about Beauty?",
+      "answer": "Based on Nykaa policy: Beauty products can be returned within 7 days only if the item is unopened and factory-sealed, since opened cosmetics cannot be resold. Apparel, Footwear, and Home textile items do not carry a warranty but are covered by the standard return policy instead.",
+      "context_query_sent_to_retriever": "What is the return policy? What about Beauty?"
+    }
+  ],
+  "persisted_history": [
+    {
+      "role": "user",
+      "content": "What is the return policy?",
+      "timestamp": "2026-09-12T14:06:37.041726+00:00"
+    },
+    {
+      "role": "assistant",
+      "content": "Based on Nykaa policy: A maximum of two reverse-pickup attempts will be made before the return request is cancelled. Customers must provide valid bank or UPI details within 10 days of the return being approved, or the refund will be held pending verification.",
+      "timestamp": "2026-09-12T14:06:37.052735+00:00"
+    },
+    {
+      "role": "user",
+      "content": "What about Beauty?",
+      "timestamp": "2026-09-12T14:06:37.097249+00:00"
+    },
+    {
+      "role": "assistant",
+      "content": "Based on Nykaa policy: Beauty products can be returned within 7 days only if the item is unopened and factory-sealed, since opened cosmetics cannot be resold. Apparel, Footwear, and Home textile items do not carry a warranty but are covered by the standard return policy instead.",
+      "timestamp": "2026-09-12T14:06:37.109249+00:00"
+    }
+  ]
+}

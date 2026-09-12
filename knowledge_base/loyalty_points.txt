@@ -1,0 +1,4 @@
+DOCUMENT_ID: loyalty_points
+TITLE: Loyalty-Points Redemption Policy
+
+Nykaa Prive loyalty points are earned at a rate of 1 point per INR 100 spent on eligible orders, excluding gift cards and shipping charges. Points can be redeemed starting at a minimum balance of 200 points, with a maximum redemption cap of 20% of the order value per transaction. Redeemed points are held pending until the order is delivered and the return window closes; if the order is returned, the redeemed points are reversed to the customer's account. Loyalty points expire 12 months after they are earned if left unused.

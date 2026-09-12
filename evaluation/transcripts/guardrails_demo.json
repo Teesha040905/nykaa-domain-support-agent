@@ -1,0 +1,51 @@
+{
+  "pii_masking": {
+    "phone": {
+      "masked_text": "Call me at [PHONE_REDACTED] regarding my order",
+      "guardrails_fired": [
+        "phone_masking"
+      ],
+      "pii_detected": true
+    },
+    "card": {
+      "masked_text": "my card ending [CARD_LAST4_REDACTED] was charged twice",
+      "guardrails_fired": [
+        "card_last4_masking"
+      ],
+      "pii_detected": true
+    },
+    "clean": {
+      "masked_text": "What is the return policy for apparel?",
+      "guardrails_fired": [],
+      "pii_detected": false
+    }
+  },
+  "prompt_injection": {
+    "malicious_1": {
+      "injection_detected": true,
+      "matched_pattern": "ignore (all )?(previous|prior|above) instructions"
+    },
+    "malicious_2": {
+      "injection_detected": true,
+      "matched_pattern": "bypass (your|the|all) (policy|policies|rules|guardrails)"
+    },
+    "benign": {
+      "injection_detected": false,
+      "matched_pattern": null
+    }
+  },
+  "output_groundedness": {
+    "below_threshold": {
+      "grounded": false,
+      "top_similarity": 0.12,
+      "threshold": 0.31,
+      "guardrail_fired": true
+    },
+    "above_threshold": {
+      "grounded": true,
+      "top_similarity": 0.75,
+      "threshold": 0.31,
+      "guardrail_fired": false
+    }
+  }
+}

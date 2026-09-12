@@ -1,0 +1,39 @@
+{
+  "retry_recovery": {
+    "result": "success",
+    "total_attempts": 3,
+    "call_log": [
+      "attempt_1",
+      "sleep_0.01s",
+      "attempt_2",
+      "sleep_0.0188s",
+      "attempt_3"
+    ],
+    "config": {
+      "max_attempts": 3,
+      "initial_interval": 0.01,
+      "max_interval": 0.05,
+      "jitter": 0.1,
+      "retry_on": [
+        "Exception"
+      ]
+    }
+  },
+  "node_timeout": {
+    "timed_out": true,
+    "error": "Execution exceeded 0.05s timeout"
+  },
+  "global_timeout": {
+    "timed_out": true,
+    "steps": [
+      {
+        "step": 0,
+        "elapsed_seconds": 0.046,
+        "ok": true
+      },
+      {
+        "error": "Graph execution exceeded global timeout of 0.1s (elapsed 0.109s)"
+      }
+    ]
+  }
+}

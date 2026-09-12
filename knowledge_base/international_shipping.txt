@@ -1,0 +1,4 @@
+DOCUMENT_ID: international_shipping
+TITLE: International Shipping Restrictions
+
+Nykaa currently ships internationally to a limited set of countries including the United States, United Kingdom, UAE, and Singapore, and only for products explicitly marked "Ships Internationally." Aerosols, flammable liquids, and certain nail-care chemicals cannot be shipped internationally due to air-freight safety regulations. International orders are billed in the destination currency and may be subject to customs duties and import taxes payable by the recipient on delivery. International shipments do not support reverse pickup, so any return must be self-shipped by the customer to a designated international returns address.

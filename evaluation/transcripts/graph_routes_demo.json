@@ -1,0 +1,50 @@
+[
+  {
+    "query": "What is the return window for apparel?",
+    "node_execution_order": [
+      "input_guard",
+      "intent_router",
+      "rag_node",
+      "output_guard",
+      "structured_response"
+    ],
+    "structured_response": {
+      "answer": "Based on Nykaa policy: Apparel, Footwear, and Home textile items do not carry a warranty but are covered by the standard return policy instead. Items marked \"Non-Returnable\" at checkout, such as earrings and intimate apparel, cannot be returned for hygiene reasons.",
+      "intent": "policy",
+      "source_documents": [
+        "warranty",
+        "return_policy",
+        "size_exchange"
+      ],
+      "order": null,
+      "grounded": true,
+      "escalation_required": false,
+      "trace_id": "route-demo-policy"
+    }
+  },
+  {
+    "query": "What is the status of order ORD0001?",
+    "node_execution_order": [
+      "input_guard",
+      "intent_router",
+      "order_tool_node",
+      "output_guard",
+      "structured_response"
+    ],
+    "structured_response": {
+      "answer": "Order ORD0001 is currently 'Returned' (value INR 3730). Escalation required: False.",
+      "intent": "order_status",
+      "source_documents": [],
+      "order": {
+        "record_id": "ORD0001",
+        "status": "Returned",
+        "order_value_inr": 3730,
+        "escalation_score": 0.1467,
+        "escalation_required": false
+      },
+      "grounded": true,
+      "escalation_required": false,
+      "trace_id": "route-demo-order"
+    }
+  }
+]

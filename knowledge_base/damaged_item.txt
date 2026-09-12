@@ -1,0 +1,4 @@
+DOCUMENT_ID: damaged_item
+TITLE: Damaged-Item Claim Process
+
+Customers who receive a damaged or defective item must report it within 48 hours of delivery through the app or website, attaching clear photos of the product, packaging, and shipping label. Verified damage claims are resolved through free replacement where stock is available, or a full refund including original shipping charges if not. Damaged-item claims skip the standard reverse-pickup queue and are prioritized for pickup within 24-48 hours to minimize customer inconvenience. Claims filed after 48 hours may still be reviewed on a case-by-case basis but are not guaranteed approval.

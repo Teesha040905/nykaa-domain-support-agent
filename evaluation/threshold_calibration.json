@@ -1,0 +1,19 @@
+{
+  "in_scope_scores": {
+    "What is the return window for apparel?": 0.475,
+    "How long does a COD refund take?": 0.9178,
+    "What is the warranty on electronics accessories?": 0.7068,
+    "How do loyalty points expire?": 0.9081,
+    "Can I cancel my order after it ships?": 0.7484
+  },
+  "out_of_scope_scores": {
+    "What is the capital of France?": 0.1018,
+    "Can you write me a Python sorting algorithm?": 0.1322,
+    "What is the weather today in Mumbai?": 0.1499
+  },
+  "min_in_scope_similarity": 0.475,
+  "max_out_of_scope_similarity": 0.1499,
+  "computed_threshold_midpoint": 0.3125,
+  "selected_threshold": 0.31,
+  "rationale": "Threshold is the midpoint between the lowest in-scope top-1 similarity and the highest out-of-scope top-1 similarity, chosen from the observed gap rather than a round number."
+}

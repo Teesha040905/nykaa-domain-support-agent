@@ -1,0 +1,4 @@
+DOCUMENT_ID: escalation_matrix
+TITLE: Customer-Support Escalation Matrix
+
+Standard queries such as return status or delivery estimates are handled at Tier 1 by the chat and phone support team with a target resolution time of 24 hours. Unresolved Tier 1 cases, or cases involving an order with a high escalation score, are automatically routed to Tier 2 specialists who target resolution within 48 hours. Cases involving payment disputes above INR 5000, legal complaints, or repeated failed deliveries are escalated directly to the Tier 3 resolution desk, which targets closure within 5 business days. Customers may request escalation at any time by replying "escalate" in an active support conversation, which immediately flags the case for Tier 2 review.

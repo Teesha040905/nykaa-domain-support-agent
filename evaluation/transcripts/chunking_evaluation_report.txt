@@ -1,0 +1,190 @@
+
+=== Strategy: fixed_overlap ===
+Query: What is the return window for apparel and footwear?
+  Relevant:     ['return_policy', 'size_exchange']
+  Retrieved:    ['return_policy', 'reverse_pickup', 'size_exchange']
+  Intersection: ['return_policy', 'size_exchange']
+  Precision@3 = |intersection|/|retrieved| = 2/3 = 0.6667
+  Recall@3    = |intersection|/|relevant|  = 2/2 = 1.0
+Query: How long does a COD refund take to reach my bank account?
+  Relevant:     ['cod_refund']
+  Retrieved:    ['cancellation', 'cod_refund', 'payment_retry']
+  Intersection: ['cod_refund']
+  Precision@3 = |intersection|/|retrieved| = 1/3 = 0.3333
+  Recall@3    = |intersection|/|relevant|  = 1/1 = 1.0
+Query: What is the estimated delivery time for a metro city order?
+  Relevant:     ['delivery_sla']
+  Retrieved:    ['damaged_item', 'delivery_sla', 'size_exchange']
+  Intersection: ['delivery_sla']
+  Precision@3 = |intersection|/|retrieved| = 1/3 = 0.3333
+  Recall@3    = |intersection|/|relevant|  = 1/1 = 1.0
+Query: Is reverse pickup available for returns at my address?
+  Relevant:     ['reverse_pickup']
+  Retrieved:    ['damaged_item', 'international_shipping', 'reverse_pickup']
+  Intersection: ['reverse_pickup']
+  Precision@3 = |intersection|/|retrieved| = 1/3 = 0.3333
+  Recall@3    = |intersection|/|relevant|  = 1/1 = 1.0
+Query: What is the warranty period for electronics accessories?
+  Relevant:     ['warranty']
+  Retrieved:    ['damaged_item', 'return_policy', 'warranty']
+  Intersection: ['warranty']
+  Precision@3 = |intersection|/|retrieved| = 1/3 = 0.3333
+  Recall@3    = |intersection|/|relevant|  = 1/1 = 1.0
+Query: Can I cancel my order after it has been shipped?
+  Relevant:     ['cancellation']
+  Retrieved:    ['cancellation', 'international_shipping', 'payment_retry']
+  Intersection: ['cancellation']
+  Precision@3 = |intersection|/|retrieved| = 1/3 = 0.3333
+  Recall@3    = |intersection|/|relevant|  = 1/1 = 1.0
+Query: When do my loyalty points expire?
+  Relevant:     ['loyalty_points']
+  Retrieved:    ['escalation_matrix', 'loyalty_points', 'payment_retry']
+  Intersection: ['loyalty_points']
+  Precision@3 = |intersection|/|retrieved| = 1/3 = 0.3333
+  Recall@3    = |intersection|/|relevant|  = 1/1 = 1.0
+Query: What happens if my online payment fails at checkout?
+  Relevant:     ['payment_retry']
+  Retrieved:    ['cod_refund', 'escalation_matrix', 'payment_retry']
+  Intersection: ['payment_retry']
+  Precision@3 = |intersection|/|retrieved| = 1/3 = 0.3333
+  Recall@3    = |intersection|/|relevant|  = 1/1 = 1.0
+Query: How do I exchange an apparel item for a different size?
+  Relevant:     ['return_policy', 'size_exchange']
+  Retrieved:    ['return_policy', 'reverse_pickup', 'size_exchange']
+  Intersection: ['return_policy', 'size_exchange']
+  Precision@3 = |intersection|/|retrieved| = 2/3 = 0.6667
+  Recall@3    = |intersection|/|relevant|  = 2/2 = 1.0
+Query: What should I do if I receive a damaged item?
+  Relevant:     ['damaged_item']
+  Retrieved:    ['damaged_item', 'reverse_pickup', 'warranty']
+  Intersection: ['damaged_item']
+  Precision@3 = |intersection|/|retrieved| = 1/3 = 0.3333
+  Recall@3    = |intersection|/|relevant|  = 1/1 = 1.0
+Query: Which countries can Nykaa ship products to internationally?
+  Relevant:     ['international_shipping']
+  Retrieved:    ['international_shipping', 'return_policy', 'warranty']
+  Intersection: ['international_shipping']
+  Precision@3 = |intersection|/|retrieved| = 1/3 = 0.3333
+  Recall@3    = |intersection|/|relevant|  = 1/1 = 1.0
+Query: How do I escalate an unresolved support case to a specialist?
+  Relevant:     ['escalation_matrix']
+  Retrieved:    ['damaged_item', 'delivery_sla', 'escalation_matrix']
+  Intersection: ['escalation_matrix']
+  Precision@3 = |intersection|/|retrieved| = 1/3 = 0.3333
+  Recall@3    = |intersection|/|relevant|  = 1/1 = 1.0
+Query: My payment failed but I was charged and now I want a refund, what happens?
+  Relevant:     ['cod_refund', 'payment_retry']
+  Retrieved:    ['cancellation', 'cod_refund', 'payment_retry']
+  Intersection: ['cod_refund', 'payment_retry']
+  Precision@3 = |intersection|/|retrieved| = 2/3 = 0.6667
+  Recall@3    = |intersection|/|relevant|  = 2/2 = 1.0
+Query: Can I cancel my order and will I get my loyalty points back?
+  Relevant:     ['cancellation', 'loyalty_points']
+  Retrieved:    ['cancellation', 'loyalty_points', 'payment_retry']
+  Intersection: ['cancellation', 'loyalty_points']
+  Precision@3 = |intersection|/|retrieved| = 2/3 = 0.6667
+  Recall@3    = |intersection|/|relevant|  = 2/2 = 1.0
+Query: If a courier can't reach my address for return pickup, can I still get a refund?
+  Relevant:     ['cod_refund', 'reverse_pickup']
+  Retrieved:    ['cod_refund', 'international_shipping', 'reverse_pickup']
+  Intersection: ['cod_refund', 'reverse_pickup']
+  Precision@3 = |intersection|/|retrieved| = 2/3 = 0.6667
+  Recall@3    = |intersection|/|relevant|  = 2/2 = 1.0
+Average Precision@3: 0.4444
+Average Recall@3:    1.0
+
+=== Strategy: sentence ===
+Query: What is the return window for apparel and footwear?
+  Relevant:     ['return_policy', 'size_exchange']
+  Retrieved:    ['return_policy', 'size_exchange', 'warranty']
+  Intersection: ['return_policy', 'size_exchange']
+  Precision@3 = |intersection|/|retrieved| = 2/3 = 0.6667
+  Recall@3    = |intersection|/|relevant|  = 2/2 = 1.0
+Query: How long does a COD refund take to reach my bank account?
+  Relevant:     ['cod_refund']
+  Retrieved:    ['cancellation', 'cod_refund', 'payment_retry']
+  Intersection: ['cod_refund']
+  Precision@3 = |intersection|/|retrieved| = 1/3 = 0.3333
+  Recall@3    = |intersection|/|relevant|  = 1/1 = 1.0
+Query: What is the estimated delivery time for a metro city order?
+  Relevant:     ['delivery_sla']
+  Retrieved:    ['damaged_item', 'delivery_sla', 'size_exchange']
+  Intersection: ['delivery_sla']
+  Precision@3 = |intersection|/|retrieved| = 1/3 = 0.3333
+  Recall@3    = |intersection|/|relevant|  = 1/1 = 1.0
+Query: Is reverse pickup available for returns at my address?
+  Relevant:     ['reverse_pickup']
+  Retrieved:    ['damaged_item', 'international_shipping', 'reverse_pickup']
+  Intersection: ['reverse_pickup']
+  Precision@3 = |intersection|/|retrieved| = 1/3 = 0.3333
+  Recall@3    = |intersection|/|relevant|  = 1/1 = 1.0
+Query: What is the warranty period for electronics accessories?
+  Relevant:     ['warranty']
+  Retrieved:    ['loyalty_points', 'return_policy', 'warranty']
+  Intersection: ['warranty']
+  Precision@3 = |intersection|/|retrieved| = 1/3 = 0.3333
+  Recall@3    = |intersection|/|relevant|  = 1/1 = 1.0
+Query: Can I cancel my order after it has been shipped?
+  Relevant:     ['cancellation']
+  Retrieved:    ['cancellation', 'delivery_sla', 'payment_retry']
+  Intersection: ['cancellation']
+  Precision@3 = |intersection|/|retrieved| = 1/3 = 0.3333
+  Recall@3    = |intersection|/|relevant|  = 1/1 = 1.0
+Query: When do my loyalty points expire?
+  Relevant:     ['loyalty_points']
+  Retrieved:    ['cod_refund', 'loyalty_points', 'return_policy']
+  Intersection: ['loyalty_points']
+  Precision@3 = |intersection|/|retrieved| = 1/3 = 0.3333
+  Recall@3    = |intersection|/|relevant|  = 1/1 = 1.0
+Query: What happens if my online payment fails at checkout?
+  Relevant:     ['payment_retry']
+  Retrieved:    ['cod_refund', 'escalation_matrix', 'payment_retry']
+  Intersection: ['payment_retry']
+  Precision@3 = |intersection|/|retrieved| = 1/3 = 0.3333
+  Recall@3    = |intersection|/|relevant|  = 1/1 = 1.0
+Query: How do I exchange an apparel item for a different size?
+  Relevant:     ['return_policy', 'size_exchange']
+  Retrieved:    ['return_policy', 'reverse_pickup', 'size_exchange']
+  Intersection: ['return_policy', 'size_exchange']
+  Precision@3 = |intersection|/|retrieved| = 2/3 = 0.6667
+  Recall@3    = |intersection|/|relevant|  = 2/2 = 1.0
+Query: What should I do if I receive a damaged item?
+  Relevant:     ['damaged_item']
+  Retrieved:    ['damaged_item', 'return_policy', 'warranty']
+  Intersection: ['damaged_item']
+  Precision@3 = |intersection|/|retrieved| = 1/3 = 0.3333
+  Recall@3    = |intersection|/|relevant|  = 1/1 = 1.0
+Query: Which countries can Nykaa ship products to internationally?
+  Relevant:     ['international_shipping']
+  Retrieved:    ['international_shipping', 'return_policy', 'reverse_pickup']
+  Intersection: ['international_shipping']
+  Precision@3 = |intersection|/|retrieved| = 1/3 = 0.3333
+  Recall@3    = |intersection|/|relevant|  = 1/1 = 1.0
+Query: How do I escalate an unresolved support case to a specialist?
+  Relevant:     ['escalation_matrix']
+  Retrieved:    ['damaged_item', 'delivery_sla', 'escalation_matrix']
+  Intersection: ['escalation_matrix']
+  Precision@3 = |intersection|/|retrieved| = 1/3 = 0.3333
+  Recall@3    = |intersection|/|relevant|  = 1/1 = 1.0
+Query: My payment failed but I was charged and now I want a refund, what happens?
+  Relevant:     ['cod_refund', 'payment_retry']
+  Retrieved:    ['cod_refund', 'damaged_item', 'payment_retry']
+  Intersection: ['cod_refund', 'payment_retry']
+  Precision@3 = |intersection|/|retrieved| = 2/3 = 0.6667
+  Recall@3    = |intersection|/|relevant|  = 2/2 = 1.0
+Query: Can I cancel my order and will I get my loyalty points back?
+  Relevant:     ['cancellation', 'loyalty_points']
+  Retrieved:    ['cancellation', 'loyalty_points', 'payment_retry']
+  Intersection: ['cancellation', 'loyalty_points']
+  Precision@3 = |intersection|/|retrieved| = 2/3 = 0.6667
+  Recall@3    = |intersection|/|relevant|  = 2/2 = 1.0
+Query: If a courier can't reach my address for return pickup, can I still get a refund?
+  Relevant:     ['cod_refund', 'reverse_pickup']
+  Retrieved:    ['cod_refund', 'international_shipping', 'reverse_pickup']
+  Intersection: ['cod_refund', 'reverse_pickup']
+  Precision@3 = |intersection|/|retrieved| = 2/3 = 0.6667
+  Recall@3    = |intersection|/|relevant|  = 2/2 = 1.0
+Average Precision@3: 0.4444
+Average Recall@3:    1.0
+
+Recommended strategy: sentence

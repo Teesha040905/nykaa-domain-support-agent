@@ -1,0 +1,4 @@
+DOCUMENT_ID: test_policy
+TITLE: Test Return Policy
+
+Customers may request a return within the applicable return window. The item must meet the eligibility conditions described in the return policy.

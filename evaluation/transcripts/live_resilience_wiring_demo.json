@@ -1,0 +1,38 @@
+{
+  "live_node_timeout": {
+    "elapsed_seconds": 5.015,
+    "node_timeout_budget_seconds": 5.0,
+    "structured_response": {
+      "answer": "This request took too long to process. Please try again.",
+      "intent": "policy",
+      "source_documents": [],
+      "order": null,
+      "grounded": false,
+      "escalation_required": false,
+      "trace_id": "evidence-rag-timeout"
+    }
+  },
+  "live_retry_recovery": {
+    "attempts_made": 2,
+    "structured_response": {
+      "answer": "Order ORD0001 is currently 'Returned' (value INR 3730). Escalation required: False.",
+      "intent": "order_status",
+      "source_documents": [],
+      "order": {
+        "record_id": "ORD0001",
+        "status": "Returned",
+        "order_value_inr": 3730,
+        "escalation_score": 0.1467,
+        "escalation_required": false
+      },
+      "grounded": true,
+      "escalation_required": false,
+      "trace_id": "evidence-order-retry"
+    }
+  },
+  "live_no_wasted_retry_on_permanent_failure": {
+    "attempts_made": 1,
+    "elapsed_seconds": 0.016,
+    "answer": "I could not find an order with ID ORD9999."
+  }
+}

@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+chroma/*.sqlite3
+chroma/*/
+!chroma/.gitkeep
+checkpoints.sqlite
+logs/*.jsonl
+!logs/.gitkeep
+evaluation/transcripts/memory_store.json
+.pytest_cache/
+*.egg-info/
