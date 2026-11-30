@@ -26,7 +26,7 @@ import time
 from agent.guardrails import mask_pii, detect_prompt_injection, check_output_groundedness
 from agent.schemas import StructuredResponse, safe_validate_response
 from agent.tools import check_order_status
-from rag.grounded_generation import SIMILARITY_THRESHOLD, MockLLM, FALLBACK_ANSWER
+from rag.grounded_generation import SIMILARITY_THRESHOLD, FALLBACK_ANSWER, get_llm
 from rag.retrieval import retrieve_dedup_by_document
 from resilience.retry import RetryConfig, retry_with_backoff
 from resilience.timeout import GraphTimeoutError, NodeTimeoutError, run_with_timeout
@@ -150,7 +150,7 @@ def rag_node(state: dict) -> dict:
     top_similarity = hits[0].similarity if hits else 0.0
     grounded = top_similarity >= SIMILARITY_THRESHOLD
 
-    llm = MockLLM()
+    llm = get_llm()
     if grounded:
         answer = llm.generate_grounded_answer(query, hits)
         source_docs = [h.parent_doc_id for h in hits]

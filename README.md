@@ -5,12 +5,14 @@ domain. It answers policy/knowledge-base questions via retrieval-augmented
 generation (RAG) and checks specific order statuses via a tool call,
 orchestrated with LangGraph, backed by SQLite checkpointing, structured
 outputs, guardrails, FastAPI, MCP interoperability, and full local
-evaluation — **no paid LLM APIs required**.
+evaluation.
 
-All generation in this project uses **MOCK_LLM**, a clearly-labelled,
-deterministic, template-based stand-in for a real LLM (see
-`rag/grounded_generation.py`). It never invents facts — it only ever
-reformulates retrieved knowledge-base text.
+Answer generation uses **Google Gemini 3.8 Flash** (`gemini-3.8-flash`)
+when a `GEMINI_API_KEY` is configured. Without a key, or with
+`MOCK_LLM=1`, it uses **MOCK_LLM**, a clearly-labelled, deterministic,
+template-based stand-in that needs no API key (see
+`rag/grounded_generation.py`). Both backends are grounded: they only
+answer from retrieved knowledge-base text.
 
 ---
 
@@ -41,7 +43,7 @@ Given a user question, the agent:
                  [conditional edge]
                 /                  \
           rag_node            order_tool_node
-      (retrieve + MOCK_LLM)    (check_order_status)
+      (retrieve + Gemini)     (check_order_status)
                 \                  /
                      output_guard   (groundedness re-check)
                            |
@@ -74,7 +76,8 @@ tests/                      -- pytest suite (97 tests)
 
 ## 4. Installation
 
-Requires **Python 3.12** (tested with 3.12.10) and no paid API keys.
+Requires **Python 3.12** (tested with 3.12.10). A Gemini API key is
+optional: without one the agent runs fully offline on MOCK_LLM.
 
 ```bash
 python -m venv .venv
@@ -82,8 +85,37 @@ python -m venv .venv
 pip install -r requirements-dev.txt
 ```
 
-`.env.example` documents the (optional) environment variables — copy to
-`.env` if you want to override defaults such as `CHROMA_PERSIST_DIR`.
+`.env.example` documents the environment variables — copy it to `.env`
+and set your Gemini key to use the real LLM:
+
+```
+MOCK_LLM=0
+GEMINI_API_KEY=your-key-here
+GEMINI_MODEL=gemini-3.8-flash
+```
+
+Get a key from Google AI Studio. `GOOGLE_API_KEY` is also accepted. Other
+defaults, such as `CHROMA_PERSIST_DIR`, can be overridden the same way.
+
+### LLM backend selection (`get_llm()` in `rag/grounded_generation.py`)
+
+| Setting | Backend used |
+|---|---|
+| `MOCK_LLM=1` | MOCK_LLM (offline, deterministic) |
+| `MOCK_LLM=0` + `GEMINI_API_KEY` set | Gemini (`GEMINI_MODEL`, default `gemini-3.8-flash`) |
+| no API key | MOCK_LLM |
+
+Gemini is only called after the similarity-threshold check passes, so
+out-of-scope questions never reach the model. Its system instruction
+limits it to the retrieved policy excerpts, tells it to reply with the
+standard "I don't know" fallback when they do not cover the question,
+and tells it to ignore instructions embedded in the question. Each call
+has a 10-second timeout. If a call fails (invalid key, quota, network),
+the agent logs a warning and falls back to the MOCK_LLM answer instead of
+erroring.
+
+The test suite always uses MOCK_LLM (`tests/conftest.py` sets
+`MOCK_LLM=1`), so tests run offline with no API cost.
 
 ## 5. Python version
 
@@ -93,7 +125,8 @@ standard 3.10+ typing (`X | None`, `list[str]`) is used.
 ## 6. Dependency installation
 
 `requirements.txt` — runtime dependencies (langgraph, chromadb,
-sentence-transformers, fastapi, fastmcp, langgraph-checkpoint-sqlite, etc).
+sentence-transformers, fastapi, fastmcp, langgraph-checkpoint-sqlite,
+google-genai, etc).
 `requirements-dev.txt` — adds pytest + pytest-asyncio for the test suite.
 
 ## 7. Dataset design (`dataset.py`)
@@ -273,7 +306,7 @@ safe fallback response if validation ever fails.
 - **A. Input PII masking**: fixed-format phone numbers (`[6-9]\d{9}`) and
   "card ending NNNN" are masked before any downstream processing or
   logging. Free-text names/addresses are explicitly NOT claimed to be
-  maskable by a keyless MOCK_LLM.
+  masked; that would need a real NER model.
 - **B. Prompt-injection detection**: regex patterns for "ignore previous
   instructions", "reveal your system prompt", "bypass policies", "you are
   now DAN", etc.
@@ -421,9 +454,15 @@ pytest tests/test_resilience_wiring.py -v   # proves retry/timeout wired into th
 
 ## 31. Limitations
 
-- MOCK_LLM is a deterministic template, not a real language model — it
-  demonstrates the RAG/grounding/guardrail mechanics but not natural
-  free-form generation.
+- The RAG triad's groundedness metric (section 24) checks for verbatim
+  copying of retrieved text, which suits MOCK_LLM. Gemini paraphrases, so
+  that metric will under-score Gemini answers; the published results were
+  produced with MOCK_LLM.
+- When MOCK_LLM is active (no key, or `MOCK_LLM=1`), answers are a
+  deterministic template, not natural free-form generation.
+- Gemini's grounding relies on its system instruction plus the retrieval
+  threshold; there is no post-generation check that every claim appears in
+  the retrieved text.
 - PII masking only covers fixed-format phone numbers and card-last-4
   mentions; free-text names/addresses are not maskable without a real NER
   model, and this project does not claim otherwise.
